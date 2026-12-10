@@ -4,6 +4,8 @@ Engineering student building software for finance, data analysis, and automation
 
 ## Selected projects
 
+[![Houcine.world CI](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml)
+
 | Project | What it does |
 | --- | --- |
 | [Houcine.world](https://github.com/HoucineMohamed/houcine-world) | Portfolio and project journal built with React, TypeScript, Vite, and Supabase. |
