@@ -1,16 +1,16 @@
-## Hi there 👋
+# Houcine Mohamed
 
-<!--
-**HoucineMohamed/HoucineMohamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student building software for finance, data analysis, and automation.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [Houcine.world](https://github.com/HoucineMohamed/houcine-world) | Portfolio and project journal built with React, TypeScript, Vite, and Supabase. |
+| [FinDash](https://github.com/HoucineMohamed/FinDash) | Python dashboard for exploring S&P 500 data. |
+
+## Open-source contributions
+
+I contribute technical answers in the Next.js community, including [debugging Server Components with the Node inspector](https://github.com/vercel/next.js/discussions/59867#discussioncomment-20275627) and [routing requests across Vercel microfrontends](https://github.com/vercel/next.js/discussions/85307#discussioncomment-20275897).
+
+[Portfolio](https://houcine.world/)
