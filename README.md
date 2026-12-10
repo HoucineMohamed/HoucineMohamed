@@ -4,7 +4,7 @@ Engineering student building software for finance, data analysis, and automation
 
 ## Selected projects
 
-[![Houcine.world CI](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml)
+[![Houcine.world CI](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ci.yml) [![Houcine.world health checks](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ecosystem-health.yml/badge.svg?branch=main)](https://github.com/HoucineMohamed/houcine-world/actions/workflows/ecosystem-health.yml)
 
 | Project | What it does |
 | --- | --- |
